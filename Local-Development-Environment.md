@@ -10,6 +10,10 @@ Apps run on Postgres. Easy install for Mac via [PostgresApp](https://postgresapp
 # Redis
 Rely on [Redis](https://redis.io/) for caching, queues, and other data.
 
+`
+brew install redis
+`
+
 # Other things
 * Git on Github
 * Homebrew
